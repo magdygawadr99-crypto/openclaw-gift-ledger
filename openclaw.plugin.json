@@ -1,0 +1,33 @@
+{
+  "id": "gift-ledger",
+  "name": "Gift Ledger",
+  "description": "Holiday gift planning: people, budgets, ideas, orders and delivery deadlines, with a daily to-do digest.",
+  "version": "0.1.0",
+  "configSchema": {
+    "type": "object",
+    "properties": {
+      "dataFile": {
+        "type": "string",
+        "description": "Where to keep the ledger JSON. Default: <OpenClaw state dir>/gift-ledger/ledger.json"
+      }
+    }
+  },
+  "activation": {
+    "onStartup": true
+  },
+  "skills": [
+    "skills"
+  ],
+  "contracts": {
+    "tools": [
+      "gift_digest",
+      "gift_overview",
+      "gift_person_add",
+      "gift_idea_add",
+      "gift_purchase",
+      "gift_status",
+      "gift_remove",
+      "gift_settings"
+    ]
+  }
+}

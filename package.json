@@ -1,0 +1,31 @@
+{
+  "name": "openclaw-gift-ledger",
+  "version": "0.1.0",
+  "description": "OpenClaw plugin for holiday gift planning: people, budgets, ideas, orders and delivery deadlines, with a daily to-do digest.",
+  "type": "module",
+  "license": "MIT",
+  "files": [
+    "src",
+    "skills",
+    "openclaw.plugin.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "typebox": "^1.4.5"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.5.17"
+  },
+  "openclaw": {
+    "extensions": [
+      "./src/index.js"
+    ]
+  },
+  "engines": {
+    "node": ">=24.16.0"
+  }
+}
