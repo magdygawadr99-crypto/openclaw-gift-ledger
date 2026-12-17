@@ -2,6 +2,8 @@
 
 Tell your OpenClaw assistant about gifts the way you'd tell a friend. Gift Ledger keeps the list, the budgets and the delivery dates, and every morning it tells you what needs doing before the big day.
 
+The write-up: **[Gift Ledger: an OpenClaw plugin that noticed Dad's present arrives 3 days after Christmas](https://dev.to/magdy_mahmoudmagdy_8a276/gift-ledger-an-openclaw-plugin-that-noticed-dads-present-arrives-3-days-after-christmas-11gd)**, a submission for DEV's OpenClaw Challenge: Round 2.
+
 > **You:** I ordered Dad a leather wallet on Amazon for 58, arriving Dec 28.
 >
 > **Assistant:** Leather wallet ordered on Amazon for $58.00. Arrives Dec 28 (3 days after Christmas). **Over budget by $8.00** ($58 > $50).
